@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>YogaSage - Blog Details</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="description" content="YogaSage yoga and wellness blog article">
+    <link href="img/favicon.ico" rel="icon">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        .article-wrap {
+            padding: 70px 0
+        }
+
+        .article-card {
+            background: #fff;
+            box-shadow: 0 8px 35px rgba(0, 0, 0, .08);
+            padding: 35px;
+            border-radius: 8px
+        }
+
+        .article-hero {
+            width: 100%;
+            max-height: 470px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 30px
+        }
+
+        .article-title {
+            font-size: 38px;
+            font-weight: 700;
+            line-height: 1.25
+        }
+
+        .article-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            color: #777;
+            margin: 18px 0 28px
+        }
+
+        .article-meta span i {
+            margin-right: 6px
+        }
+
+        .article-content p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #555
+        }
+
+        .article-content h3 {
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 700
+        }
+
+        .review-section {
+            margin-top: 35px
+        }
+
+        .review {
+            padding: 20px 0;
+            border-bottom: 1px solid #eee
+        }
+
+        .review:last-child {
+            border-bottom: 0
+        }
+
+        .review-name {
+            font-weight: 700
+        }
+
+        .stars {
+            letter-spacing: 2px
+        }
+
+        .back-link {
+            margin-bottom: 25px;
+            display: inline-block
+        }
+
+        .quote-box {
+            background: #f7f1eb;
+            border-left: 4px solid #d69b63;
+            padding: 22px;
+            margin: 25px 0;
+            font-style: italic;
+            color: #555
+        }
+
+        .related {
+            margin-top: 35px
+        }
+
+        .related a {
+            font-weight: 600
+        }
+
+        .rating-summary {
+            background: #f8f8f8;
+            border-radius: 8px;
+            padding: 25px;
+            margin-top: 25px
+        }
+
+        .rating-number {
+            font-size: 38px;
+            font-weight: 800
+        }
+
+        .review-form {
+            margin-top: 35px;
+            padding-top: 30px;
+            border-top: 1px solid #eee
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-bar d-none d-md-block">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="top-bar-left">
+                        <div class="text"><i class="far fa-clock"></i>
+                            <h2>8:00 - 9:00</h2>
+                            <p>Mon - Fri</p>
+                        </div>
+                        <div class="text"><i class="fa fa-phone-alt"></i>
+                            <h2>+91 9876543210</h2>
+                            <p>For Appointment</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="top-bar-right">
+                        <div class="social"><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i
+                                    class="fab fa-facebook-f"></i></a><a href="#"><i
+                                    class="fab fa-linkedin-in"></i></a><a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid"><a href="index.html" class="navbar-brand">Yoga<span>Sage</span></a><button
+                type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse"><span
+                    class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                <div class="navbar-nav ml-auto"><a href="index.html" class="nav-item nav-link">Home</a><a
+                        href="about.html" class="nav-item nav-link">About</a><a href="service.html"
+                        class="nav-item nav-link">Service</a><a href="price.html" class="nav-item nav-link">Price</a><a
+                        href="class.html" class="nav-item nav-link">Class</a><a href="team.html"
+                        class="nav-item nav-link">Trainer</a><a href="portfolio.html" class="nav-item nav-link">Pose</a>
+                    <div class="nav-item dropdown"><a href="#" class="nav-link dropdown-toggle active"
+                            data-toggle="dropdown">Blog</a>
+                        <div class="dropdown-menu"><a href="blog_updated.html" class="dropdown-item">Blog Grid</a><a
+                                href="single.html" class="dropdown-item">Blog Detail</a></div>
+                    </div><a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2>Blog Details</h2>
+                </div>
+                <div class="col-12"><a href="blog_updated.html">Blog</a><a href="single.html">Article</a></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="article-wrap">
+        <div class="container">
+            <div id="article"></div>
+        </div>
+    </div>
+
+    <div class="footer wow fadeIn" data-wow-delay="0.3s">
+        <div class="container-fluid">
+            <div class="container">
+                <div class="footer-info"><a href="index.html" class="footer-logo">Yoga<span>Sage</span></a>
+                    <h3>123 Street, Mumbai, India</h3>
+                    <div class="footer-menu">
+                        <p>+91 9876543210</p>
+                        <p>amitpadhi1234567@gmail.com</p>
+                    </div>
+                    <div class="footer-social"><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i
+                                class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a
+                            href="#"><i class="fab fa-instagram"></i></a><a href="#"><i
+                                class="fab fa-linkedin-in"></i></a></div>
+                </div>
+            </div>
+            <div class="container copyright">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p>&copy; <a href="#">YogaSage</a>, All Right Reserved.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p>Designed By Amit Padhi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const posts = {
+            1: { title: 'Start Your Morning With Yoga', author: 'Ananya Mehta', date: '24-Oct-2026', img: 'img/blog-1.jpg', cat: 'Healthy Habits', reviews: 12, rating: '4.9', intro: 'A calm morning can set the tone for the entire day. A short yoga session does not need to be complicated or intense. The goal is to wake the body gently, connect movement with breathing and create a few quiet minutes before the day begins.', body: [['A simple 15-minute routine', 'Begin with comfortable breathing, followed by gentle neck and shoulder movements. Move into Cat-Cow, Child’s Pose, a low lunge and a relaxed seated forward fold. Finish with two or three minutes of slow breathing.'], ['Why consistency matters', 'Practising for fifteen minutes regularly is often easier to maintain than waiting for a free hour. Keep your mat ready, choose a fixed time and focus on building a habit rather than chasing perfection.'], ['Make your mornings comfortable', 'Practise on an empty or light stomach, keep water nearby and avoid forcing a stretch. If you experience pain or have a medical condition, seek appropriate professional guidance before starting a new routine.']], reviews: [['Kavya Nair', '5', 'The short routine is easy to follow before work. I especially liked the breathing section.'], ['Arjun Patel', '5', 'A practical article for beginners. I started with ten minutes and now practise almost every morning.'], ['Sneha Joshi', '4', 'Simple and realistic tips without making the routine feel complicated.']] },
+            2: { title: '5 Yoga Poses for Better Flexibility', author: 'Priya Sharma', date: '18-Oct-2026', img: 'img/blog-2.jpg', cat: 'Flexibility', reviews: 18, rating: '4.8', intro: 'Flexibility develops gradually through regular movement, controlled breathing and patience. These beginner-friendly poses can be included in a balanced practice without forcing the body beyond its comfortable range.', body: [['1. Downward-Facing Dog', 'A gentle version can lengthen the back of the body while encouraging steady breathing. Keep the knees slightly bent if the hamstrings feel tight.'], ['2. Low Lunge', 'A low lunge can open the front of the hip. Keep the front knee aligned comfortably and avoid sinking into pain.'], ['3. Butterfly Pose', 'Sit tall with the soles of the feet together and allow the knees to relax naturally. Avoid pushing the knees down.'], ['4. Cat-Cow', 'Move slowly between a rounded and gently extended spine. Coordinate each movement with your breath.'], ['5. Child’s Pose', 'Use this restorative position between stronger movements or at the end of practice to relax the body.']], reviews: [['Ishita Shah', '5', 'The pose-by-pose explanation made this very beginner friendly.'], ['Vivek Rao', '5', 'I liked the safety reminders, especially not forcing a stretch.'], ['Pooja Menon', '4', 'Useful routine for days when my body feels stiff after sitting.']] },
+            3: { title: 'How Rohan Built a Daily Yoga Habit', author: 'Rohan Verma', date: '11-Oct-2026', img: 'img/blog-3.jpg', cat: 'Daily Practice', reviews: 15, rating: '4.7', intro: 'Rohan’s story is a reminder that a sustainable yoga practice can start small. Instead of trying to complete a long routine every day, he began with ten minutes and gradually created a routine that fitted around work and family commitments.', body: [['Start smaller than you think', 'Ten minutes is enough to begin. Rohan chose three simple movements, two stretches and a short breathing exercise rather than trying to learn an entire sequence at once.'], ['Attach yoga to an existing habit', 'Practising after waking up made the routine predictable. Keeping the mat visible also reduced the friction of getting started.'], ['Track progress without pressure', 'Instead of measuring progress only through flexibility, Rohan tracked consistency, energy and how comfortable he felt during practice.']], reviews: [['Nikhil Patil', '5', 'The idea of starting with ten minutes actually helped me begin.'], ['Aarti Desai', '5', 'Very relatable for anyone balancing work and personal goals.'], ['Manish Gupta', '4', 'Good reminder that consistency is more important than long sessions.']] },
+            4: { title: 'Pranayama: The Art of Better Breathing', author: 'Meera Iyer', date: '04-Oct-2026', img: 'img/blog-4.jpg', cat: 'Pranayama', reviews: 21, rating: '4.9', intro: 'Breathing is central to yoga. Pranayama practices encourage awareness of the breath and can become a calming part of a yoga session when practised gently and appropriately.', body: [['Begin with natural breathing', 'Sit comfortably with a relaxed face and shoulders. Observe the natural breath for a few minutes before changing its rhythm.'], ['Try gentle alternate-nostril breathing', 'Practise slowly without forcing the breath or holding it for uncomfortable periods. Beginners should learn the technique carefully and stop if they feel dizzy or unwell.'], ['End with quiet observation', 'After breathing exercises, sit quietly for a minute and notice how your body and mind feel. This creates a calm transition back into daily activities.']], reviews: [['Meera Kapoor', '5', 'The breathing instructions are calm and easy to understand.'], ['Rahul Joshi', '5', 'I appreciated that the article did not encourage forcing breath retention.'], ['Tanvi Kulkarni', '5', 'A useful introduction to pranayama for a beginner.']] },
+            5: { title: 'Easy Yoga Stretches for Office Workers', author: 'Rahul Deshmukh', date: '27-Sep-2026', img: 'img/blog-5.jpg', cat: 'Office Wellness', reviews: 16, rating: '4.8', intro: 'Long hours at a desk can leave the neck, shoulders, hips and back feeling stiff. Short movement breaks can help you change posture and reconnect with your body during a busy workday.', body: [['Desk shoulder release', 'Sit tall, roll the shoulders slowly and take a few relaxed breaths. Avoid fast or forceful circles.'], ['Seated spinal movement', 'Keep the feet grounded and gently rotate the torso within a comfortable range. Move slowly rather than using momentum.'], ['Stand and reset', 'Every so often, stand up, walk for a few minutes and stretch the hips and legs. Small movement breaks can be easier to maintain than one long session at the end of the day.']], reviews: [['Sahil More', '5', 'Perfect for someone working at a desk for most of the day.'], ['Riya Shah', '5', 'The short breaks are easy to fit between meetings.'], ['Omkar Jadhav', '4', 'Simple exercises that do not require a yoga mat at work.']] },
+            6: { title: 'Build a Consistent Yoga Practice at Home', author: 'Neha Kulkarni', date: '20-Sep-2026', img: 'img/blog-6.jpg', cat: 'Healthy Habits', reviews: 14, rating: '4.8', intro: 'A home yoga practice can be flexible, private and affordable. The key is not creating a perfect studio at home, but building an environment that makes regular practice easier.', body: [['Choose a dedicated space', 'A small, clean and well-ventilated corner is enough. Keep your mat and basic accessories nearby so preparation takes less time.'], ['Create a realistic weekly plan', 'Start with three or four sessions per week. Mix mobility, strength, relaxation and breathing instead of repeating the same intense routine every day.'], ['Listen to your body', 'Progress should be gradual. Take rest days, modify poses when needed and avoid comparing your practice with videos or other people.']], reviews: [['Anjali Bhosale', '5', 'The advice about making a small dedicated space really helped.'], ['Karan Singh', '5', 'A realistic weekly plan instead of an overwhelming daily target.'], ['Divya Iyer', '4', 'Good article for someone who wants to start practising at home.']] }
+        };
+        const id = new URLSearchParams(location.search).get('post') || '1'; const p = posts[id] || posts[1];
+        const article = document.getElementById('article');
+        article.innerHTML = `<div class="article-card wow fadeInUp"><a class="back-link" href="blog_updated.html"><i class="fa fa-arrow-left"></i> Back to Blog</a><img class="article-hero" src="${p.img}" alt="${p.title}"><h1 class="article-title">${p.title}</h1><div class="article-meta"><span><i class="far fa-user"></i>${p.author}</span><span><i class="far fa-calendar-alt"></i>${p.date}</span><span><i class="far fa-list-alt"></i>${p.cat}</span><span><i class="far fa-comments"></i>${p.reviews} Reviews</span></div><div class="article-content"><p class="lead">${p.intro}</p>${p.body.map(x => `<h3>${x[0]}</h3><p>${x[1]}</p>`).join('')}<div class="quote-box">“A consistent practice is not about doing everything perfectly. It is about giving yourself a little time and attention, regularly.”</div></div><div class="rating-summary"><div class="row align-items-center"><div class="col-md-3 text-center"><div class="rating-number">${p.rating}</div><div class="stars">★★★★★</div><small>Reader rating</small></div><div class="col-md-9"><h4>${p.reviews} reader reviews</h4><p class="mb-0">Reviews shown on this demo project are sample community feedback created for the YogaSage website.</p></div></div></div><div class="review-section"><h3>Reader Reviews</h3>${p.reviews.map(r => `<div class="review"><div class="d-flex justify-content-between"><span class="review-name">${r[0]}</span><span class="stars">${'★'.repeat(Number(r[1]))}${'☆'.repeat(5 - Number(r[1]))}</span></div><p class="mb-0 mt-2">${r[2]}</p></div>`).join('')}</div><div class="review-form"><h3>Leave a Review</h3><form onsubmit="event.preventDefault(); alert('Thank you for your review!');"><div class="form-row"><div class="form-group col-md-6"><input class="form-control" required placeholder="Your name"></div><div class="form-group col-md-6"><select class="form-control"><option>5 Stars</option><option>4 Stars</option><option>3 Stars</option><option>2 Stars</option><option>1 Star</option></select></div></div><div class="form-group"><textarea class="form-control" rows="4" required placeholder="Write your review..."></textarea></div><button class="btn" type="submit">Submit Review <i class="fa fa-angle-right"></i></button></form></div><div class="related"><h3>More From YogaSage</h3><p><a href="blog_updated.html">Explore all yoga articles and wellness guides →</a></p></div></div>`;
+    </script>
+</body>
+
+</html>
